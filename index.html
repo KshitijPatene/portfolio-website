@@ -1,1 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kshitij Patene — Aspiring Full Stack Web Developer</title>
+  <meta name="description" content="Portfolio of Kshitij Patene, an aspiring full stack web developer specializing in HTML, CSS, JavaScript, Java and SQL." />
 
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== LOADER ===================== -->
+  <div class="loader" id="loader">
+    <div class="loader__mark">
+      <span>&lt;</span>KP<span>/&gt;</span>
+    </div>
+    <div class="loader__bar"><div class="loader__bar-fill"></div></div>
+  </div>
+
+  <!-- ===================== CURSOR GLOW ===================== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===================== NAVIGATION ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#home" class="nav__logo"><span>&lt;</span>Kshitij<span>/&gt;</span></a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#about" class="nav__link">About</a>
+        <a href="#skills" class="nav__link">Skills</a>
+        <a href="#education" class="nav__link">Education</a>
+        <a href="#projects" class="nav__link">Projects</a>
+        <a href="#journey" class="nav__link">Journey</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+
+      <a href="#contact" class="btn btn--ghost nav__cta">Let's Talk</a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" id="home">
+      <div class="hero__bg">
+        <div class="blob blob--one"></div>
+        <div class="blob blob--two"></div>
+        <div class="blob blob--three"></div>
+        <div class="grid-overlay"></div>
+      </div>
+
+      <div class="hero__inner container">
+        <div class="hero__text">
+          <p class="eyebrow"><span class="eyebrow__dot"></span>Available for internships &amp; junior roles</p>
+
+          <h1 class="hero__title">
+            Hi, I'm <span class="text-gradient">Kshitij Patene</span>
+          </h1>
+
+          <h2 class="hero__subtitle">
+            <span id="typedText"></span><span class="cursor-blink">|</span>
+          </h2>
+
+          <p class="hero__desc">
+            Computer Science undergrad from India who enjoys turning ideas into
+            clean, functional interfaces. I build with HTML, CSS and JavaScript,
+            and I'm currently deepening my backend and database skills to grow
+            into a well-rounded full stack developer.
+          </p>
+
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary magnetic">
+              <span>View My Work</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn--outline magnetic">
+              <span>Get In Touch</span>
+            </a>
+          </div>
+
+          <div class="hero__socials">
+            <a href="#" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="mailto:hello@kshitijpatene.dev" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="profile-card glass">
+            <div class="profile-card__glow"></div>
+            <div class="profile-card__frame">
+              <div class="profile-placeholder">
+                <i class="fa-solid fa-user"></i>
+              </div>
+            </div>
+            <div class="profile-card__badge">
+              <i class="fa-solid fa-code"></i>
+              <span>Full Stack in progress</span>
+            </div>
+          </div>
+
+          <div class="code-window glass" id="codeWindow">
+            <div class="code-window__top">
+              <span class="dot dot--red"></span>
+              <span class="dot dot--yellow"></span>
+              <span class="dot dot--green"></span>
+              <span class="code-window__title">about-me.js</span>
+            </div>
+            <pre class="code-window__body"><code><span class="tok-key">const</span> <span class="tok-var">developer</span> = {
+  <span class="tok-prop">name</span>: <span class="tok-str">'Kshitij Patene'</span>,
+  <span class="tok-prop">based</span>: <span class="tok-str">'India'</span>,
+  <span class="tok-prop">stack</span>: [<span class="tok-str">'HTML'</span>, <span class="tok-str">'CSS'</span>, <span class="tok-str">'JS'</span>],
+  <span class="tok-prop">learning</span>: <span class="tok-str">'Backend + SQL'</span>,
+  <span class="tok-prop">hireable</span>: <span class="tok-bool">true</span>,
+};</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll down">
+        <span>Scroll</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="about" id="about">
+      <div class="container">
+        <p class="section-eyebrow reveal">About Me</p>
+        <h2 class="section-title reveal">The developer behind the code</h2>
+
+        <div class="about__grid">
+          <div class="about__copy reveal">
+            <p>
+              I'm a Computer Science undergraduate based in India with a strong
+              pull toward building things people can actually click, use, and
+              enjoy. What started as curiosity about how websites work turned
+              into hours spent tweaking CSS animations and debugging JavaScript
+              at 1 a.m.
+            </p>
+            <p>
+              I care about writing code that's easy to read six months later,
+              interfaces that feel considered rather than default, and small
+              details — a hover state, a transition curve — that most users
+              never consciously notice but always feel.
+            </p>
+            <p>
+              Right now I'm expanding beyond the front end: getting comfortable
+              with databases, backend logic, and the architecture that holds a
+              real product together, so I can ship complete features rather
+              than just pages.
+            </p>
+
+            <div class="about__stats">
+              <div class="stat">
+                <span class="stat__num" data-count="5">0</span>
+                <span class="stat__label">Projects Built</span>
+              </div>
+              <div class="stat">
+                <span class="stat__num" data-count="7">0</span>
+                <span class="stat__label">Core Technologies</span>
+              </div>
+              <div class="stat">
+                <span class="stat__num" data-count="1">0</span>
+                <span class="stat__label">Certification</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__panel reveal">
+            <div class="info-card">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <span class="info-card__label">Location</span>
+                <span class="info-card__value">India</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <span class="info-card__label">Education</span>
+                <span class="info-card__value">B.Sc. Computer Science</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-briefcase"></i>
+              <div>
+                <span class="info-card__label">Looking for</span>
+                <span class="info-card__value">Internships &amp; Junior Roles</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-certificate"></i>
+              <div>
+                <span class="info-card__label">Certified in</span>
+                <span class="info-card__value">Web Development Basics</span>
+              </div>
+            </div>
+            <a href="#" class="btn btn--primary about__resume">
+              <i class="fa-solid fa-download"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="skills" id="skills">
+      <div class="container">
+        <p class="section-eyebrow reveal">Skills</p>
+        <h2 class="section-title reveal">What I build with</h2>
+        <p class="section-desc reveal">
+          A focused toolkit I've practiced through real projects, plus the
+          areas I'm actively leveling up right now.
+        </p>
+
+        <div class="skills__grid">
+          <div class="skill-bars reveal">
+            <div class="skill-bar">
+              <div class="skill-bar__head">
+                <span><i class="fa-brands fa-html5"></i> HTML5</span>
+                <span class="skill-bar__pct">90%</span>
+              </div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head">
+                <span><i class="fa-brands fa-css3-alt"></i> CSS3</span>
+                <span class="skill-bar__pct">85%</span>
+              </div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head">
+                <span><i class="fa-brands fa-js"></i> JavaScript</span>
+                <span class="skill-bar__pct">75%</span>
+              </div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="75"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head">
+                <span><i class="fa-brands fa-java"></i> Java</span>
+                <span class="skill-bar__pct">70%</span>
+              </div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head">
+                <span><i class="fa-solid fa-database"></i> SQL</span>
+                <span class="skill-bar__pct">65%</span>
+              </div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="65"></div></div>
+            </div>
+            <div class="skill-bar">
+              <div class="skill-bar__head">
+                <span><i class="fa-brands fa-git-alt"></i> Git &amp; GitHub</span>
+                <span class="skill-bar__pct">80%</span>
+              </div>
+              <div class="skill-bar__track"><div class="skill-bar__fill" data-width="80"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-rings reveal">
+            <div class="ring-card">
+              <svg class="ring" viewBox="0 0 120 120">
+                <circle class="ring__track" cx="60" cy="60" r="52"></circle>
+                <circle class="ring__fill" cx="60" cy="60" r="52" data-pct="70"></circle>
+              </svg>
+              <span class="ring__value">70%</span>
+              <span class="ring__label">Responsive Design</span>
+            </div>
+            <div class="ring-card">
+              <svg class="ring" viewBox="0 0 120 120">
+                <circle class="ring__track" cx="60" cy="60" r="52"></circle>
+                <circle class="ring__fill" cx="60" cy="60" r="52" data-pct="65"></circle>
+              </svg>
+              <span class="ring__value">65%</span>
+              <span class="ring__label">Frontend Dev</span>
+            </div>
+            <div class="ring-card">
+              <svg class="ring" viewBox="0 0 120 120">
+                <circle class="ring__track" cx="60" cy="60" r="52"></circle>
+                <circle class="ring__fill" cx="60" cy="60" r="52" data-pct="50"></circle>
+              </svg>
+              <span class="ring__value">50%</span>
+              <span class="ring__label">Backend Dev</span>
+            </div>
+            <div class="ring-card">
+              <svg class="ring" viewBox="0 0 120 120">
+                <circle class="ring__track" cx="60" cy="60" r="52"></circle>
+                <circle class="ring__fill" cx="60" cy="60" r="52" data-pct="55"></circle>
+              </svg>
+              <span class="ring__value">55%</span>
+              <span class="ring__label">Database Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION & CERTIFICATES ===================== -->
+    <section class="education" id="education">
+      <div class="container">
+        <p class="section-eyebrow reveal">Education &amp; Certificates</p>
+        <h2 class="section-title reveal">Foundations I've built on</h2>
+
+        <div class="education__grid">
+          <div class="edu-card reveal">
+            <div class="edu-card__icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <span class="edu-card__tag">Degree</span>
+            <h3>Bachelor of Science in Computer Science</h3>
+            <p>Core coursework in data structures, algorithms, databases and
+              software fundamentals, alongside self-directed web development
+              practice.</p>
+          </div>
+
+          <div class="edu-card reveal">
+            <div class="edu-card__icon"><i class="fa-solid fa-certificate"></i></div>
+            <span class="edu-card__tag">Certificate</span>
+            <h3>Web Development Basics — NIIT Foundation</h3>
+            <p>Structured training covering HTML, CSS and JavaScript
+              fundamentals, applied directly to the projects in this
+              portfolio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROJECTS ===================== -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <p class="section-eyebrow reveal">Projects</p>
+        <h2 class="section-title reveal">Things I've shipped</h2>
+        <p class="section-desc reveal">
+          A mix of front-end builds and small full-stack experiments — each
+          one taught me something I didn't know going in.
+        </p>
+
+        <div class="projects__grid">
+
+          <article class="project-card reveal tilt">
+            <div class="project-card__image">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div class="project-card__body">
+              <h3>Portfolio Website</h3>
+              <p>A hand-coded personal portfolio built from scratch with
+                vanilla HTML, CSS and JavaScript — including the animations
+                on this very page.</p>
+              <div class="badges">
+                <span class="badge">HTML5</span>
+                <span class="badge">CSS3</span>
+                <span class="badge">JavaScript</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="#" class="btn btn--outline btn--sm"><i class="fa-brands fa-github"></i> Code</a>
+                <a href="#" class="btn btn--primary btn--sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal tilt">
+            <div class="project-card__image">
+              <i class="fa-solid fa-wallet"></i>
+            </div>
+            <div class="project-card__body">
+              <h3>Expense Tracker</h3>
+              <p>A budgeting tool that logs income and expenses, calculates
+                running balances, and visualizes spending with a clean,
+                distraction-free interface.</p>
+              <div class="badges">
+                <span class="badge">JavaScript</span>
+                <span class="badge">Local Storage</span>
+                <span class="badge">CSS3</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="#" class="btn btn--outline btn--sm"><i class="fa-brands fa-github"></i> Code</a>
+                <a href="#" class="btn btn--primary btn--sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal tilt">
+            <div class="project-card__image">
+              <i class="fa-solid fa-cloud-sun-rain"></i>
+            </div>
+            <div class="project-card__body">
+              <h3>Weather App</h3>
+              <p>Real-time weather lookup by city using a public API, with
+                graceful loading states and a card-based forecast layout.</p>
+              <div class="badges">
+                <span class="badge">JavaScript</span>
+                <span class="badge">REST API</span>
+                <span class="badge">CSS3</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="#" class="btn btn--outline btn--sm"><i class="fa-brands fa-github"></i> Code</a>
+                <a href="#" class="btn btn--primary btn--sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal tilt">
+            <div class="project-card__image">
+              <i class="fa-solid fa-list-check"></i>
+            </div>
+            <div class="project-card__body">
+              <h3>To-Do List</h3>
+              <p>A task manager with add, edit, complete and delete flows,
+                persistent storage, and subtle micro-interactions on every
+                action.</p>
+              <div class="badges">
+                <span class="badge">JavaScript</span>
+                <span class="badge">DOM API</span>
+                <span class="badge">HTML5</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="#" class="btn btn--outline btn--sm"><i class="fa-brands fa-github"></i> Code</a>
+                <a href="#" class="btn btn--primary btn--sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal tilt">
+            <div class="project-card__image">
+              <i class="fa-solid fa-calculator"></i>
+            </div>
+            <div class="project-card__body">
+              <h3>Calculator</h3>
+              <p>A keyboard-accessible calculator with a custom button grid,
+                operator chaining, and careful handling of edge cases like
+                divide-by-zero.</p>
+              <div class="badges">
+                <span class="badge">JavaScript</span>
+                <span class="badge">CSS Grid</span>
+                <span class="badge">HTML5</span>
+              </div>
+              <div class="project-card__actions">
+                <a href="#" class="btn btn--outline btn--sm"><i class="fa-brands fa-github"></i> Code</a>
+                <a href="#" class="btn btn--primary btn--sm">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== JOURNEY TIMELINE ===================== -->
+    <section class="journey" id="journey">
+      <div class="container">
+        <p class="section-eyebrow reveal">My Journey</p>
+        <h2 class="section-title reveal">How I got here</h2>
+
+        <div class="timeline">
+          <div class="timeline__line"></div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content glass">
+              <span class="timeline__tag">Started</span>
+              <h3>First lines of HTML</h3>
+              <p>Wrote my first web page and got hooked on seeing markup turn
+                into something visual in the browser.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content glass">
+              <span class="timeline__tag">Studied</span>
+              <h3>Began B.Sc. in Computer Science</h3>
+              <p>Built a foundation in programming logic, data structures and
+                databases that now underpins everything I build.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content glass">
+              <span class="timeline__tag">Certified</span>
+              <h3>Completed Web Development Basics at NIIT</h3>
+              <p>Formalized my front-end skills and started building real,
+                shareable projects instead of isolated exercises.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__content glass">
+              <span class="timeline__tag">Building</span>
+              <h3>Growing toward full stack</h3>
+              <p>Currently deepening backend logic and database design, one
+                project at a time, with the goal of shipping complete
+                features end to end.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY HIRE ME ===================== -->
+    <section class="why-hire">
+      <div class="container">
+        <p class="section-eyebrow reveal">Why Hire Me</p>
+        <h2 class="section-title reveal">What I bring to a team</h2>
+
+        <div class="why-hire__grid">
+          <div class="why-card reveal">
+            <div class="why-card__icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3>Fast, Curious Learner</h3>
+            <p>I pick up new tools quickly because I actually enjoy
+              understanding how they work under the hood, not just how to use
+              them.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-card__icon"><i class="fa-solid fa-pen-ruler"></i></div>
+            <h3>Detail-Obsessed</h3>
+            <p>Spacing, transitions, edge cases — I notice the small things
+              that separate a page that works from one that feels finished.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-card__icon"><i class="fa-solid fa-comments"></i></div>
+            <h3>Clear Communicator</h3>
+            <p>I write readable code and equally readable explanations, so
+              teammates never have to guess what a piece of logic is doing.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-card__icon"><i class="fa-solid fa-arrow-trend-up"></i></div>
+            <h3>Growth-Oriented</h3>
+            <p>I actively seek feedback and treat every project — including
+              this portfolio — as a chance to raise my own bar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <p class="section-eyebrow reveal">Contact</p>
+        <h2 class="section-title reveal">Let's build something together</h2>
+        <p class="section-desc reveal">
+          Have an opportunity, a project, or just a question? My inbox is
+          open.
+        </p>
+
+        <div class="contact__grid">
+          <form class="contact-form glass reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your full name" required />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me a bit about what you have in mind..." required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn--primary contact-form__submit magnetic">
+              <span>Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <p class="form-success" id="formSuccess">Message sent — thanks for reaching out! I'll reply soon.</p>
+          </form>
+
+          <div class="contact-info reveal">
+            <div class="info-card">
+              <i class="fa-solid fa-envelope"></i>
+              <div>
+                <span class="info-card__label">Email</span>
+                <span class="info-card__value">kshitijpatene@gmail.com</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <span class="info-card__label">Location</span>
+                <span class="info-card__value">India</span>
+              </div>
+            </div>
+            <div class="info-card">
+              <i class="fa-brands fa-github"></i>
+              <div>
+                <span class="info-card__label">GitHub</span>
+                <span class="info-card__value">github.com/kshitijpatene</span>
+              </div>
+            </div>
+            <div class="social-row">
+              <a href="#" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="nav__logo"><span>&lt;</span>Kshitij<span>/&gt;</span></a>
+      <p>&copy; <span id="year"></span> Kshitij Patene. Designed &amp; built from scratch.</p>
+      <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
